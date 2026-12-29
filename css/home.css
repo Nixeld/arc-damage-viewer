@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#0b0e12;color:#f1f5fb;font:16px/1.6 Arial,sans-serif}
+body{max-width:1280px;margin:auto;padding:0 4vw}
+a{color:#76f6d2;text-decoration:none}
+a:hover{text-decoration:underline}
+header,.brand,figure,.grid a{display:flex;align-items:center}
+header{height:82px;justify-content:space-between;font-size:14px}
+.brand{font-size:21px;color:white;font-weight:bold;gap:6px;letter-spacing:-.7px}
+.brand span{font-weight:400;color:#c1c9d4}
+i{width:26px;height:24px;transform:skew(-22deg);background:repeating-linear-gradient(90deg,#76f6d2 0 6px,transparent 6px 9px);margin-right:8px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;padding:5%;gap:3%;background:radial-gradient(ellipse at 78% 45%,#27395788,transparent 54%),radial-gradient(#ffffff15 .8px,transparent 1px) center/21px 21px,#10141b;border:1px solid #303640;border-radius:20px}
+h1,h2{line-height:1.03;letter-spacing:-.05em;margin:20px 0}
+h1{font-size:clamp(38px,5.1vw,70px)}
+small{color:#76f6d2;font:600 12px monospace;letter-spacing:1.2px}
+p,footer{color:#b4bfce;margin:0 0 24px}
+.cta{display:inline-block;background:#76f6d2;color:#08261f;border-radius:9px;padding:13px 22px;font-weight:bold}
+.cta:hover{background:#a7ffe7;text-decoration:none}
+figure{margin:0;flex-direction:column;gap:20px;font:13px monospace}
+figure img{width:95%;height:auto;filter:drop-shadow(0 16px 18px #0007)}
+figcaption span{color:#ff922e}b{color:#508aff}
+h2{font-size:32px;margin:0 0 10px}
+#machines,.guide{padding:48px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:10px}
+.grid a{background:#15191f;border:1px solid #303640;border-radius:10px;color:white;padding:12px;gap:12px;font-weight:bold;font-size:15px}
+.grid a:hover{border-color:#76f6d2;text-decoration:none;color:#76f6d2}
+.grid img{object-fit:contain;filter:brightness(1.45)}
+.guide,footer{border-top:1px solid #303640}
+.guide p{max-width:78ch}
+h3{margin:24px 0 5px}
+footer{padding:24px 0;font-size:13px}
+@media(max-width:740px){.hero{grid-template-columns:1fr;padding:28px 6%;gap:25px}figure img{max-width:300px}.brand{font-size:16px}header{font-size:12px}.grid{grid-template-columns:1fr 1fr}.grid a{flex-direction:column;gap:6px}small{font-size:10px}.cta{width:100%;text-align:center}}

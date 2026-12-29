@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3D Armor Inspector & Damage Calculator | ARC Raiders</title>
+<meta name="description" content="Rotate an ARC machine, inspect weak points and armor layers, and compare weapon damage and shots to destroy each part.">
+<meta name="robots" content="index,follow">
+<meta property="og:image" content="https://nixeld.github.io/arc-damage-viewer/assets/images/bastion.webp">
+<meta property="og:url" content="https://nixeld.github.io/arc-damage-viewer/viewer.html">
+<link rel="canonical" href="https://nixeld.github.io/arc-damage-viewer/viewer.html">
+<link rel="stylesheet" href="css/style.css">
+<header><a href="./" style="text-decoration:none;color:inherit"><strong><i></i> ARC <span>Damage Viewer</span></strong></a><button id="help">ⓘ　Field guide</button></header>
+<main>
+<section>
+<div class="bar"><label>ARC<select id="machine"></select></label><div class="frame"><span id="hpLabel">HP</span><b id="frame"></b></div><button id="reset">↺　Reset damage</button></div>
+<div id="stage">
+<div id="modes"><button class="active">Damage</button><button>Part HP</button><button>Shots left</button></div>
+<div id="tools"><button id="home" title="Reset camera">⌖</button><button id="plus" title="Zoom in">+</button><button id="minus" title="Zoom out">−</button><button id="full" title="Fullscreen">⛶</button></div>
+<div id="tip"></div><div id="status">Loading geometry…</div>
+<div id="legend"></div>
+</div>
+<div class="foot">Drag to orbit　 ·　 Scroll to zoom　 ·　 Click to inspect <label><input id="strip" type="checkbox"> Hide armor</label></div>
+
+</section>
+<aside>
+<article><label>Weapon<select id="gun"></select></label><div id="base"></div><div class="pair">Armor transfer factor <b id="factor"></b></div>
+<div class="note">Higher values favor damage past armor. The exact amount that reaches the body is unknown.</div></article>
+<div id="result" role="status"></div>
+<article id="details" aria-live="polite"></article>
+</aside>
+<details id="experiment">
+<summary>Body damage estimate <span>Experimental</span></summary>
+<div class="estimateGrid">
+<div class="assumption">
+<label for="share">Assumed share reaching the body <output id="shareValue" for="share">50%</output></label>
+<input id="share" type="range" min="0" max="100" step="5" value="50">
+</div>
+<div id="estimate" aria-live="polite"></div>
+<div class="estimateNote">The actual share is unknown. Enable the checkbox above Fire to apply this estimate to future shots. Direct body hits count once. Reset damage clears past estimates.</div>
+</div>
+</details>
+<section class="list"><div class="bar"><h2>Target priority</h2><select id="sort" aria-label="Rank parts by"><option>Highest damage</option><option>Fastest armor break</option><option>Fewest shots</option></select></div>
+<div id="rows"></div></section>
+</main>
+<footer>Unofficial ARC Raiders tool · Game assets © Embark Studios · Models and stats by <a href="https://github.com/Teralix42/ArcRaidersAssets">Teralix42</a>, converted and recolored · <a href="licenses/credits.md">Credits & license</a></footer>
+<dialog><button onclick="this.parentNode.close()">Close</button><h2>Field guide</h2>
+<p>Pick a part or ranked row to preview one projectile. Fire to track hits. The latest result appears above the part details. Destroyed parts remain visible until you hide them. Hide armor to scout covered targets. A hidden layer does not guarantee a clear shot.</p>
+<p>Damage uses the <a href="https://teralix42.github.io/ArcRaidersAssets/weapons/">Against ARC tables</a> at neutral range, per projectile. Ratios compare with normal damage. No falloff, splash, extra pellets or overkill transfer. Counts use listed values and round up.</p>
+<p>HP tracks the whole machine. Part HP tracks the selected component. Direct body hits reduce HP, and destroying all three Hydra turrets brings its HP to zero. The <a href="https://github.com/Teralix42/ArcRaidersAssets/blob/main/Stats/ARC/Damage_Model.md">damage model</a> does not specify how much damage passes from other parts to the machine. Shots left counts one projectile per hit. For shotguns, several pellets can hit with one trigger pull. Underneath shows the next visible part along your aim, without predicting penetration. A dash means unavailable or inapplicable.</p>
+<p>Mesh triangles use dominant vertex groups. Overlapping parts, poses and collision in game may differ. Rankings include internal parts. Select Isolate to see their shape.</p>
+</dialog><script type="module" src="js/app.js"></script></html>

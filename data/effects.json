@@ -1,0 +1,450 @@
+{
+  "rules": {
+    "bastion": {
+      "Weakpoint_02": [
+        {
+          "needs": [
+            "Weakpoint_02"
+          ],
+          "targets": [
+            "Insides_02"
+          ]
+        }
+      ],
+      "Weakpoint_01_L_01": [
+        {
+          "needs": [
+            "Weakpoint_01_L_01"
+          ],
+          "targets": [
+            "LowerLeg_01_L_01"
+          ]
+        }
+      ],
+      "Weakpoint_01_L_02": [
+        {
+          "needs": [
+            "Weakpoint_01_L_02"
+          ],
+          "targets": [
+            "LowerLeg_01_L_02"
+          ]
+        }
+      ],
+      "Weakpoint_01_L_03": [
+        {
+          "needs": [
+            "Weakpoint_01_L_03"
+          ],
+          "targets": [
+            "LowerLeg_01_L_03"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_01": [
+        {
+          "needs": [
+            "Weakpoint_01_R_01"
+          ],
+          "targets": [
+            "LowerLeg_01_R_01"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_02": [
+        {
+          "needs": [
+            "Weakpoint_01_R_02"
+          ],
+          "targets": [
+            "LowerLeg_01_R_02"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_03": [
+        {
+          "needs": [
+            "Weakpoint_01_R_03"
+          ],
+          "targets": [
+            "LowerLeg_01_R_03"
+          ]
+        }
+      ]
+    },
+    "bombardier": {
+      "Weakpoint_02": [
+        {
+          "needs": [
+            "Weakpoint_02"
+          ],
+          "targets": [
+            "Insides_01"
+          ]
+        }
+      ],
+      "Weakpoint_01_L_01": [
+        {
+          "needs": [
+            "Weakpoint_01_L_01"
+          ],
+          "targets": [
+            "LowerLeg_01_L_01"
+          ]
+        }
+      ],
+      "Weakpoint_01_L_02": [
+        {
+          "needs": [
+            "Weakpoint_01_L_02"
+          ],
+          "targets": [
+            "LowerLeg_01_L_02"
+          ]
+        }
+      ],
+      "Weakpoint_01_L_03": [
+        {
+          "needs": [
+            "Weakpoint_01_L_03"
+          ],
+          "targets": [
+            "LowerLeg_01_L_03"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_01": [
+        {
+          "needs": [
+            "Weakpoint_01_R_01"
+          ],
+          "targets": [
+            "LowerLeg_01_R_01"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_02": [
+        {
+          "needs": [
+            "Weakpoint_01_R_02"
+          ],
+          "targets": [
+            "LowerLeg_01_R_02"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_03": [
+        {
+          "needs": [
+            "Weakpoint_01_R_03"
+          ],
+          "targets": [
+            "LowerLeg_01_R_03"
+          ]
+        }
+      ]
+    },
+    "bully": {
+      "Weakpoint_01_L_01": [
+        {
+          "needs": [
+            "Weakpoint_01_L_01"
+          ],
+          "targets": [
+            "LowerLeg_01_L"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_01": [
+        {
+          "needs": [
+            "Weakpoint_01_R_01"
+          ],
+          "targets": [
+            "LowerLeg_01_R"
+          ]
+        }
+      ],
+      "Weakpoint_01_L_02": [
+        {
+          "needs": [
+            "Weakpoint_01_L_02"
+          ],
+          "targets": [
+            "LowerLeg_02_L"
+          ]
+        }
+      ],
+      "Weakpoint_01_R_02": [
+        {
+          "needs": [
+            "Weakpoint_01_R_02"
+          ],
+          "targets": [
+            "LowerLeg_02_R"
+          ]
+        }
+      ]
+    },
+    "comet": {},
+    "fireball": {},
+    "firefly": {
+      "ShieldLower_01": [
+        {
+          "needs": [
+            "ShieldLower_01"
+          ],
+          "targets": [
+            "ShieldWing_L",
+            "ShieldWing_R"
+          ]
+        }
+      ]
+    },
+    "hornet": {},
+    "hydra": {
+      "Turret_01": [
+        {
+          "needs": [
+            "Turret_01",
+            "Turret_02",
+            "Turret_03"
+          ],
+          "targets": [
+            "Frame_01"
+          ]
+        }
+      ],
+      "Turret_02": [
+        {
+          "needs": [
+            "Turret_01",
+            "Turret_02",
+            "Turret_03"
+          ],
+          "targets": [
+            "Frame_01"
+          ]
+        }
+      ],
+      "Turret_03": [
+        {
+          "needs": [
+            "Turret_01",
+            "Turret_02",
+            "Turret_03"
+          ],
+          "targets": [
+            "Frame_01"
+          ]
+        }
+      ]
+    },
+    "leaper": {},
+    "matriarch": {},
+    "pop": {},
+    "queen": {},
+    "reclaimer": {},
+    "rocketeer": {},
+    "sentinel": {},
+    "shredder": {},
+    "skulker": {
+      "Thruster_L_01": [
+        {
+          "needs": [
+            "Thruster_L_01"
+          ],
+          "targets": [
+            "LegArmor_L_01"
+          ]
+        }
+      ],
+      "Thruster_L_02": [
+        {
+          "needs": [
+            "Thruster_L_02"
+          ],
+          "targets": [
+            "LegArmor_L_02"
+          ]
+        }
+      ],
+      "Thruster_R_01": [
+        {
+          "needs": [
+            "Thruster_R_01"
+          ],
+          "targets": [
+            "LegArmor_R_01"
+          ]
+        }
+      ],
+      "Thruster_R_02": [
+        {
+          "needs": [
+            "Thruster_R_02"
+          ],
+          "targets": [
+            "LegArmor_R_02"
+          ]
+        }
+      ]
+    },
+    "snitch": {
+      "SubFrame_01": [
+        {
+          "needs": [
+            "SubFrame_01"
+          ],
+          "targets": [
+            "Frame_Thruster_L",
+            "Thruster_01"
+          ]
+        }
+      ],
+      "SubFrame_02": [
+        {
+          "needs": [
+            "SubFrame_02"
+          ],
+          "targets": [
+            "Frame_Thruster_R",
+            "Thruster_02"
+          ]
+        }
+      ],
+      "SubFrame_03": [
+        {
+          "needs": [
+            "SubFrame_03"
+          ],
+          "targets": [
+            "Frame_Thruster_Re",
+            "Thruster_03"
+          ]
+        }
+      ]
+    },
+    "spotter": {},
+    "surveyor": {},
+    "tick": {},
+    "turbine": {},
+    "turret": {},
+    "vaporizer": {
+      "ThrusterPart_L_01": [
+        {
+          "needs": [
+            "ThrusterPart_L_01",
+            "ThrusterPart_L_02"
+          ],
+          "targets": [
+            "ThrusterRoot_L_01"
+          ]
+        }
+      ],
+      "ThrusterPart_L_02": [
+        {
+          "needs": [
+            "ThrusterPart_L_01",
+            "ThrusterPart_L_02"
+          ],
+          "targets": [
+            "ThrusterRoot_L_01"
+          ]
+        }
+      ],
+      "ThrusterPart_L_03": [
+        {
+          "needs": [
+            "ThrusterPart_L_03",
+            "ThrusterPart_L_04"
+          ],
+          "targets": [
+            "ThrusterRoot_L_02"
+          ]
+        }
+      ],
+      "ThrusterPart_L_04": [
+        {
+          "needs": [
+            "ThrusterPart_L_03",
+            "ThrusterPart_L_04"
+          ],
+          "targets": [
+            "ThrusterRoot_L_02"
+          ]
+        }
+      ],
+      "ThrusterPart_R_01": [
+        {
+          "needs": [
+            "ThrusterPart_R_01",
+            "ThrusterPart_R_02"
+          ],
+          "targets": [
+            "ThrusterRoot_R_01"
+          ]
+        }
+      ],
+      "ThrusterPart_R_02": [
+        {
+          "needs": [
+            "ThrusterPart_R_01",
+            "ThrusterPart_R_02"
+          ],
+          "targets": [
+            "ThrusterRoot_R_01"
+          ]
+        }
+      ],
+      "ThrusterPart_R_03": [
+        {
+          "needs": [
+            "ThrusterPart_R_03",
+            "ThrusterPart_R_04"
+          ],
+          "targets": [
+            "ThrusterRoot_R_02"
+          ]
+        }
+      ],
+      "ThrusterPart_R_04": [
+        {
+          "needs": [
+            "ThrusterPart_R_03",
+            "ThrusterPart_R_04"
+          ],
+          "targets": [
+            "ThrusterRoot_R_02"
+          ]
+        }
+      ]
+    },
+    "wasp": {}
+  },
+  "prop": {
+    "anvil": 1.0,
+    "aphelion": 1.0,
+    "arpeggio": 0.4,
+    "bantam": 1.0,
+    "bettina": 1.0,
+    "bobcat": 0.1,
+    "burletta": 0.1,
+    "canto": 0.4,
+    "equalizer": 1.0,
+    "ferro": 1.0,
+    "hairpin": 0.1,
+    "il-toro": 0.4,
+    "jupiter": 0.4,
+    "kettle": 0.1,
+    "osprey": 0.4,
+    "rattler": 0.4,
+    "renegade": 0.4,
+    "stiletto": 0.2,
+    "stitcher": 0.1,
+    "tempest": 0.4,
+    "torrente": 0.4,
+    "venator": 0.4,
+    "vulcano": 0.4
+  }
+}
