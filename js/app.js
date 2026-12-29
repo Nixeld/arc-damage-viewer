@@ -203,9 +203,11 @@ function advice(p) {
     return notes.length ? '<div class="hint">' + notes.join(" ") + "</div>" : "";
 }
 
+let componentShare = Number($("share").value);
+
 function bodyEstimate(p) {
     const factor = p.group === "Armor" ? prop[gun.value] : 1;
-    return damage(p) * factor * Number($("share").value) / 100;
+    return direct(p) ? damage(p) : damage(p) * factor * componentShare / 100;
 }
 
 function fire(p, d) {
@@ -249,7 +251,9 @@ function updateEstimate() {
     const p = selected;
     if (!p) return;
     const factor = p.group === "Armor" ? prop[gun.value] : 1;
-    const share = Number($("share").value);
+    const share = direct(p) ? 100 : componentShare;
+    $("share").value = share;
+    $("shareLabel").textContent = direct(p) ? "Direct body hit" : "Assumed share reaching the body";
     $("shareValue").textContent = share + "%";
     const value = bodyEstimate(p);
     const unavailable = direct(p) ? "Direct body hit. No estimate needed." : !Number.isFinite(value) || !frame || left(p) === 0 || p.fixed ? "No estimate available." : "";
@@ -260,7 +264,10 @@ function updateEstimate() {
     $("estimate").innerHTML = unavailable || `<div><b>${fmt(value)}</b> damage per projectile</div><span>${fmt(damage(p))} damage${armor} × ${share}%</span>`;
 }
 
-$("share").oninput = updateEstimate;
+$("share").oninput = () => {
+    componentShare = Number($("share").value);
+    updateEstimate();
+};
 
 function layerPanel(p) {
     const next = layers.find(q => q !== p && !q.hidden && !(strip.checked && q.group === "Armor"));

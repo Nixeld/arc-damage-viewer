@@ -29,7 +29,7 @@
 <summary>Body damage estimate <span>Experimental</span></summary>
 <div class="estimateGrid">
 <div class="assumption">
-<label for="share">Assumed share reaching the body <output id="shareValue" for="share">50%</output></label>
+<label for="share"><span id="shareLabel">Assumed share reaching the body</span> <output id="shareValue" for="share">50%</output></label>
 <input id="share" type="range" min="0" max="100" step="5" value="50">
 </div>
 <div id="estimate" aria-live="polite"></div>
@@ -45,4 +45,4 @@
 <p>Damage uses the <a href="https://teralix42.github.io/ArcRaidersAssets/weapons/">Against ARC tables</a> at neutral range, per projectile. Ratios compare with normal damage. No falloff, splash, extra pellets or overkill transfer. Counts use listed values and round up.</p>
 <p>HP tracks the whole machine. Part HP tracks the selected component. Direct body hits reduce HP, and destroying all three Hydra turrets brings its HP to zero. The <a href="https://github.com/Teralix42/ArcRaidersAssets/blob/main/Stats/ARC/Damage_Model.md">damage model</a> does not specify how much damage passes from other parts to the machine. Shots left counts one projectile per hit. For shotguns, several pellets can hit with one trigger pull. Underneath shows the next visible part along your aim, without predicting penetration. A dash means unavailable or inapplicable.</p>
 <p>Mesh triangles use dominant vertex groups. Overlapping parts, poses and collision in game may differ. Rankings include internal parts. Select Isolate to see their shape.</p>
-</dialog><script type="module" src="js/app.js"></script></html>
+</dialog><script type="module" src="js/app.js?v=direct-hit-100"></script></html>
